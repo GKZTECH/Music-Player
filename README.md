@@ -6,7 +6,7 @@ The application allows users to create a personal media library by adding songs 
 
 I wrote this software to improve my skills as a software engineer by practicing structured programming, object-oriented design, and the use of C++ standard libraries. Through this project, I learned how to organize a larger application into multiple files, separate class declarations from implementations, and manage relationships between different objects.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video]https://www.youtube.com/watch?v=EMl7kxfEQHQ
 
 # Development Environment
 
