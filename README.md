@@ -29,14 +29,19 @@ The project uses several C++ standard libraries, including:
 
 The software demonstrates C++ concepts such as:
 
-- Classes and objects.
-- Abstract classes.
-- Inheritance.
-- Virtual functions.
-- Polymorphism.
-- Dynamic memory allocation using `new` and `delete`.
-- STL containers.
-- File input/output operations.
+- Variables
+
+- Expressions
+
+- Conditionals
+
+- Loops
+
+- Functions
+
+- Classes
+
+- Data structure from STL (such as a vector, list, or map)
 
 # Useful Websites
 
