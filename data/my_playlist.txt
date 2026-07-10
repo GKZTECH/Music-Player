@@ -1,2 +1,2 @@
-Perfect,240
-C++ Weekly,900
+Work,120
+C++ Tutorials,600

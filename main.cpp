@@ -5,7 +5,7 @@
 
 void menu() {
 
-    std::cout << "\n===== CLI Music Player =====\n";
+    std::cout << "\n Music Player \n";
     std::cout << "1. Add Song\n";
     std::cout << "2. Add Podcast\n";
     std::cout << "3. View Playlist\n";
